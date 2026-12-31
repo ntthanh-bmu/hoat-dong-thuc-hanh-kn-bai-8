@@ -76,9 +76,9 @@ body.lan3-done .post-card .gv-answer{display:block}
 <body>
 <header>
   <h1>Bài 8 — Kiểm nghiệm thuốc bột sủi bọt Hapacol 150 Flu</h1>
-  <p>Mỗi gói 1,5 g chứa paracetamol 150 mg và clorpheniramin maleat 1 mg · Tiêu chuẩn cơ sở · Clip không có tiếng, hãy đọc phụ đề · Số liệu trong clip là ví dụ minh họa</p>
+  <p>Mỗi gói 1,5 g chứa paracetamol 150 mg và clorpheniramin maleat 1 mg · Tiêu chuẩn cơ sở · Chỉ tiêu 1–7: clip có tiếng và phụ đề, chọn bước có lỗi sai · Số liệu trong clip là ví dụ minh họa</p>
   <p style="font-weight:700;margin-top:8px">Hoàn thành hoạt động này trước buổi thực nghiệm trên lớp. Bạn phải trả lời đầy đủ câu hỏi của cả 7 chỉ tiêu, câu tổng hợp và hoạt động Post-test. Độ mịn chỉ giới thiệu yêu cầu, không thực hiện; paracetamol chỉ nêu yêu cầu 135–165 mg/gói.</p>
-  <p>Hãy xem clip, chọn các khung hình có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng khung đã chọn. Đáp án sẽ được thảo luận trên lớp.</p>
+  <p>Hãy xem clip, chọn các bước hoặc khung hình có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng lựa chọn. Đáp án sẽ được thảo luận trên lớp.</p>
   <span class="badge">Chế độ giáo viên — đáp án mẫu đang hiện</span>
 </header>
 <nav id="nav"></nav>
@@ -86,76 +86,76 @@ body.lan3-done .post-card .gv-answer{display:block}
 <footer>Cả 7 chỉ tiêu, câu tổng hợp và Post-test đều mở ngay từ đầu; hãy dùng mục lục để chuyển tới từng phần và trả lời đầy đủ. Mỗi chỉ tiêu làm tối đa 2 lần; Post-test làm 2 lần luyện tập và lần thứ ba tính điểm do giảng viên mở bằng link riêng sau buổi thực hành, có giới hạn thời gian; trang cho biết bạn làm đúng hay chưa đúng, đã đúng bao nhiêu hoạt động và tỉ lệ phần trăm đúng, kèm gợi ý ôn tập chung, nhưng không hiện đáp án cụ thể. Đáp án chi tiết sẽ được thảo luận trên lớp.</footer>
 <script>
 const DATA=[
-{id:1,title:"Chỉ tiêu 1 — Hình thức",video:"clip-chi-tieu-1.mp4",
- req:"Yêu cầu: thuốc bột màu vàng, khô rời, mùi thơm, nhận xét bằng cảm quan. Đầu clip giới thiệu độ mịn (không dưới 97% khối lượng qua rây số 1400, chỉ giới thiệu, không thực hiện) và yêu cầu paracetamol 135–165 mg/gói (chỉ nêu yêu cầu, không dựng thao tác định lượng).",
- frames:[["M1","Thẻ mở đầu bài thực hành"],["M2","Giới thiệu độ mịn và yêu cầu paracetamol"],["1.1","Thẻ chỉ tiêu, các gói thuốc bột"],["1.2","Đổ bột lên đĩa còn đọng giọt nước"],["1.3","Ghi thông tin mẫu trên nhãn vào sổ"],["1.4","Trải bột trên đĩa khô, quan sát màu"],["1.5","Phẩy nhẹ, nhận xét mùi thơm"],["1.6","Ngón tay trần bốc, xoa bột trên đĩa"],["1.7","Ghi mô tả quan sát thực tế"],["1.8","Đối chiếu yêu cầu, kết luận phiếu"]],
- correct:"1.4",wrong:["1.2","1.6"],
+{id:1,title:"Chỉ tiêu 1 — Hình thức",video:"clip-chi-tieu-1.mp4",stepMode:true,
+ req:"Yêu cầu: thuốc bột màu vàng, khô rời, mùi thơm, nhận xét bằng cảm quan.",
+ frames:[["1","Chuẩn bị gói thuốc, đĩa thủy tinh và sổ tay"],["2","Mở gói, đổ bột ra đĩa quan sát"],["3","Ghi nhận xét màu bột vào sổ tay"],["4","Kiểm tra mùi thơm của bột"],["5","Đối chiếu yêu cầu hình thức"],["6","Kết luận và ghi kết quả vào phiếu"]],
+ correct:"5",wrong:["2","4"],
  missingOpts:["Chưa nhận xét mùi của bột thuốc","Chưa đối chiếu mô tả với yêu cầu","Không thiếu bước nào"],missingOk:2,
- hint:"Chú ý tình trạng đĩa đựng bột ở khung đầu tiên đổ bột, và cách kiểm nghiệm viên kiểm tra độ khô rời của bột ở một khung sau đó.",
+ hint:"Chú ý tình trạng đĩa đựng bột khi đổ bột ra quan sát, và cách kiểm nghiệm viên tiếp xúc với bột khi kiểm tra mùi, độ khô rời.",
  errKeys:[[["dia uot","dong nuoc","giot nuoc","dia con uot","bot von"],["dia kho","lau kho","dia sach kho"]],
           [["tay tran","ngon tay","boc bot","xoa bot","cham tay"],["cam quan","khong cham","khong dung tay","quan sat","ngua mui","phay"]]],
  verdictKeys:[["dat"],["vang"],["kho roi"],["thom"]],
- model:"<ul><li><b>Thao tác đúng — khung 1.4:</b> đổ bột lên đĩa khô sạch, trải mỏng quan sát màu vàng, khô rời; khung 1.5 phẩy nhẹ nhận xét mùi thơm.</li><li><b>Thao tác sai 1 — khung 1.2:</b> đổ bột lên đĩa còn đọng giọt nước làm bột vón cục, sai lệch nhận xét độ khô rời; sửa lại là dùng đĩa khô sạch rồi mới đổ bột quan sát.</li><li><b>Thao tác sai 2 — khung 1.6:</b> dùng ngón tay trần bốc, xoa trực tiếp bột để kiểm tra độ khô rời, làm nhiễm bẩn và hút ẩm mẫu; sửa lại là nhận xét bằng cảm quan trên đĩa khô, không chạm tay trần vào bột.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> đạt, vì bột màu vàng, khô rời, mùi thơm đúng yêu cầu.</li></ul>"},
-{id:2,title:"Chỉ tiêu 2 — Độ đồng đều khối lượng",video:"clip-chi-tieu-2.mp4",
+ model:"<ul><li><b>Thao tác sai 1 — Bước 2:</b> đổ bột lên đĩa còn đọng giọt nước, bột gặp nước và vón cục, làm sai lệch nhận xét độ khô rời; sửa lại là dùng đĩa thủy tinh khô sạch rồi mới đổ bột quan sát.</li><li><b>Thao tác sai 2 — Bước 4:</b> dùng bàn tay trần bốc, xoa trực tiếp bột trên đĩa khi kiểm tra mùi, làm nhiễm bẩn và hút ẩm mẫu; sửa lại là nhận xét bằng cảm quan, ngửi/phẩy nhẹ, không chạm tay trần vào bột.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> đạt, vì bột màu vàng, khô rời, mùi thơm đúng yêu cầu.</li></ul>"},
+{id:2,title:"Chỉ tiêu 2 — Độ đồng đều khối lượng",video:"clip-chi-tieu-2.mp4",stepMode:true,
  req:"Yêu cầu: gói ghi nhãn 1,5 g; giới hạn chênh lệch ±7,0% so với khối lượng trung bình (trung bình minh họa 1,4980 g, giới hạn 1,3931–1,6029 g). Cân gói nguyên (m1), cắt mở lấy hết thuốc, dùng bông lau sạch bột bám mặt trong vỏ, cân vỏ (m2), khối lượng bột = m1 − m2; làm đủ 20 gói, ghi khối lượng tới 4 chữ số thập phân. Không quá 2 đơn vị ngoài giới hạn và không đơn vị nào vượt gấp đôi giới hạn (±14% so với trung bình: 1,2883–1,7077 g).",
- frames:[["2.1","Thẻ chỉ tiêu, 20 gói lấy ngẫu nhiên"],["2.2","Cân gói nguyên 1,6200 g, ghi cột khối lượng bột"],["2.3","Cắt mở gói, lấy hết thuốc ra"],["2.4","Cân vỏ còn bột bám mặt trong: 0,1800 g"],["2.5","Cân gói nguyên tiếp theo, ghi cột m1"],["2.6","Lau sạch vỏ, trừ bì: 1,6200 − 0,1200 = 1,5000 g"],["2.7","Bảng khối lượng bột 20 gói, đối chiếu giới hạn"],["2.8","Ghi kết luận vào phiếu phân tích"]],
- correct:"2.6",wrong:["2.2","2.4"],
+ frames:[["1","Lấy 20 gói, chuẩn bị cân, kéo và bông lau"],["2","Cân gói đầu tiên, ghi khối lượng vào sổ"],["3","Cắt gói, lấy bột ra và lau vỏ gói"],["4","Cân vỏ gói để tính khối lượng bột"],["5","Làm tương tự, ghi đủ 20 gói"],["6","Tính trung bình và giới hạn ±7,0%"],["7","Đối chiếu, kết luận và ghi phiếu"]],
+ correct:"6",wrong:["2","4"],
  missingOpts:["Chưa cân khối lượng vỏ gói","Chưa tính khối lượng bột bằng m1 − m2","Không thiếu bước nào"],missingOk:2,
- hint:"Chú ý số 1,6200 g được ghi vào cột nào trong sổ tay, và mặt trong vỏ gói còn gì khi đem cân vỏ. Ghi khối lượng tới 4 chữ số thập phân.",
+ hint:"Chú ý khối lượng 1,6200 g của gói nguyên được ghi vào cột nào, và mặt trong vỏ gói còn gì khi đem cân vỏ. Ghi khối lượng tới 4 chữ số thập phân.",
  errKeys:[[["goi nguyen","chua tru bi","chua tru vo","m1","ca vo"],["tru bi","tru vo","m1 tru m2","m1 - m2","hieu so"]],
           [["con bot bam","chua lau","bot bam mat trong","vo con bot"],["lau sach","bong lau","lau bang bong"]]],
  verdictKeys:[["dat"],["0/20","khong goi nao","khong co goi"],["1,3931","1.3931","1,393","1.393"],["1,6029","1.6029","1,603","1.603"]],
- model:"<ul><li><b>Thao tác đúng — khung 2.6:</b> dùng bông lau sạch bột bám mặt trong vỏ rồi cân vỏ, tính bột = m1 − m2 = 1,6200 − 0,1200 = 1,5000 g.</li><li><b>Thao tác sai 1 — khung 2.2:</b> ghi khối lượng gói nguyên 1,6200 g vào cột khối lượng bột, chưa trừ bì vỏ gói; sửa lại là ghi vào cột m1 rồi trừ khối lượng vỏ sạch m2.</li><li><b>Thao tác sai 2 — khung 2.4:</b> cân vỏ khi còn bột bám mặt trong (0,1800 g) làm khối lượng vỏ cao hơn thực tế; sửa lại là dùng bông lau sạch bột bám mặt trong vỏ rồi mới cân vỏ.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> 0/20 gói ngoài giới hạn 1,3931–1,6029 g (trung bình 1,4980 g) nên đạt.</li></ul>"},
-{id:3,title:"Chỉ tiêu 3 — Giảm khối lượng do làm khô",video:"clip-chi-tieu-3.mp4",
+ model:"<ul><li><b>Thao tác sai 1 — Bước 2:</b> cân gói nguyên được 1,6200 g rồi ghi ngay vào cột khối lượng bột, chưa trừ bì vỏ gói; sửa lại là ghi 1,6200 g vào cột m1, sau đó trừ khối lượng vỏ sạch m2 để tính khối lượng bột.</li><li><b>Thao tác sai 2 — Bước 4:</b> cân vỏ khi mặt trong còn nhiều bột bám, khối lượng vỏ 0,1450 g cao hơn vỏ sạch; sửa lại là dùng bông lau sạch bột bám mặt trong vỏ rồi mới cân vỏ.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> 0/20 gói ngoài giới hạn 1,3931–1,6029 g (trung bình 1,4980 g) nên đạt.</li></ul>"},
+{id:3,title:"Chỉ tiêu 3 — Giảm khối lượng do làm khô",video:"clip-chi-tieu-3.mp4",stepMode:true,
  req:"Yêu cầu: không quá 3%. Làm khô bì thủy tinh rộng miệng đáy bằng có nắp mài 30 phút rồi cân; cân ngay khoảng 1,5 g mẫu (±10%), dàn lớp dày không quá 5 mm, sấy 80 °C ± 2 trong 1 giờ, làm nguội tới nhiệt độ phòng trong bình hút ẩm silica gel rồi cân ngay.",
- frames:[["3.1","Thẻ chỉ tiêu, tủ sấy 80 °C ± 2"],["3.2","Cân bì khô: 20,0000 g"],["3.3","Mẫu dàn lớp dày 12 mm"],["3.4","Ghi bì và mẫu trước sấy 21,5000 g"],["3.5","Dàn lớp mỏng ≤ 5 mm, sấy 1 giờ"],["3.6","Để nguội trên mặt bàn cạnh tủ sấy"],["3.7","Chuẩn bị bình hút ẩm silica gel"],["3.8","Làm nguội trong bình hút ẩm, cân ngay"],["3.9","Tính giảm 2,27%, đối chiếu ≤ 3%"]],
- correct:"3.5",wrong:["3.3","3.6"],
+ frames:[["1","Chuẩn bị bì có nắp, tủ sấy, bình hút ẩm và cân"],["2","Cân bì khô, ghi khối lượng bì"],["3","Cho khoảng 1,5 g mẫu vào bì và dàn mẫu"],["4","Đặt bì vào tủ sấy 80 °C trong 1 giờ"],["5","Hết giờ sấy, lấy bì ra"],["6","Để bì nguội rồi cân lại"],["7","Tính khối lượng giảm và đối chiếu yêu cầu"],["8","Kết luận và ghi kết quả vào phiếu"]],
+ correct:"4",wrong:["3","6"],
  missingOpts:["Chưa làm khô bì trước khi cân","Chưa cân lại sau khi làm nguội","Không thiếu bước nào"],missingOk:2,
- hint:"Chú ý độ dày lớp mẫu trong bì trước khi sấy so với quy định, và nơi bì được để nguội sau khi lấy khỏi tủ sấy.",
+ hint:"Chú ý độ dày lớp mẫu trong bì so với thước mm, và bì nóng được để nguội ở đâu trước khi cân lại.",
  errKeys:[[["12 mm","lop day","day hon 5","qua day"],["5 mm","lop mong","khong qua 5"]],
-          [["mat ban","ngoai khong khi","de nguoi tren ban","hut am tro lai"],["binh hut am","silica gel","can ngay"]]],
+          [["mat ban","ngoai khong khi","de nguoi tren ban","hut am tro lai","canh binh hut am"],["binh hut am","silica gel","can ngay","trong binh"]]],
  verdictKeys:[["dat"],["2,27","2.27"],["3%","khong qua 3"]],
- model:"<ul><li><b>Thao tác đúng — khung 3.5:</b> dàn mẫu thành lớp mỏng không quá 5 mm, sấy 80 °C ± 2 trong 1 giờ; khung 3.8 làm nguội trong bình hút ẩm silica gel rồi cân ngay.</li><li><b>Thao tác sai 1 — khung 3.3:</b> dàn mẫu thành lớp dày 12 mm, vượt quy định không quá 5 mm, mẫu khô không đều; sửa lại là dàn mỏng lớp mẫu không quá 5 mm.</li><li><b>Thao tác sai 2 — khung 3.6:</b> để nguội bì trên mặt bàn, mẫu hút ẩm trở lại làm sai khối lượng sau sấy; sửa lại là làm nguội tới nhiệt độ phòng trong bình hút ẩm silica gel rồi cân ngay.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> giảm 2,27%, không quá 3% nên đạt.</li></ul>"},
-{id:4,title:"Chỉ tiêu 4 — Độ tan",video:"clip-chi-tieu-4.mp4",
+ model:"<ul><li><b>Thao tác sai 1 — Bước 3:</b> dàn mẫu thành lớp dày khoảng 12 mm, vượt quy định không quá 5 mm, mẫu khô không đều; sửa lại là dàn mỏng lớp mẫu không quá 5 mm.</li><li><b>Thao tác sai 2 — Bước 6:</b> để bì nguội trên mặt bàn cạnh bình hút ẩm, không cho vào bình hút ẩm, mẫu hút ẩm trở lại làm sai khối lượng sau sấy; sửa lại là làm nguội tới nhiệt độ phòng trong bình hút ẩm silica gel rồi cân ngay.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> giảm 2,27%, không quá 3% nên đạt.</li></ul>"},
+{id:4,title:"Chỉ tiêu 4 — Độ tan",video:"clip-chi-tieu-4.mp4",stepMode:true,
  req:"Yêu cầu: một liều tan trong 200 ml nước ở 20–25 °C. Thử 6 liều, chế phẩm đạt khi mỗi liều tan hoặc phân tán hết trong vòng 5 phút.",
- frames:[["4.1","Thẻ chỉ tiêu, cốc 200 ml nước 22 °C"],["4.2","Cốc nước 40 °C, sủi bọt mạnh"],["4.3","Chuẩn bị đồng hồ và 6 liều"],["4.4","Cốc 200 ml nước 22 °C, bấm đồng hồ"],["4.5","Liều 1 tan 2,5 phút, ghi kết luận đạt"],["4.6","Thử tiếp các liều còn lại, bấm giờ"],["4.7","Bảng thời gian tan 6 liều"],["4.8","Ghi kết luận vào phiếu phân tích"]],
- correct:"4.4",wrong:["4.2","4.5"],
+ frames:[["1","Chuẩn bị 6 gói thuốc, 6 cốc nước và đồng hồ"],["2","Chuẩn bị nước cho các cốc thử"],["3","Cho một liều vào cốc 200 ml nước, bấm giờ"],["4","Liều tan hết sau 2,5 phút, ghi thời gian"],["5","Ghi kết quả của chỉ tiêu vào sổ"],["6","Đối chiếu yêu cầu thử 6 liều, mỗi liều trong 5 phút"],["7","Kết luận và ghi kết quả vào phiếu"]],
+ correct:"3",wrong:["2","5"],
  missingOpts:["Chưa bấm giờ cho từng liều","Chưa thử đủ 6 liều","Không thiếu bước nào"],missingOk:2,
- hint:"Chú ý nhiệt độ nước ghi trên nhiệt kế trong cốc, và số liều đã thử xong khi kết luận đạt được ghi vào sổ.",
+ hint:"Chú ý nhiệt độ nước trên nhiệt kế, và số liều đã thử xong khi kết quả đạt được ghi vào sổ.",
  errKeys:[[["40","nuoc nong","nhiet do cao","qua nong"],["20","25","22"]],
           [["1 lieu","mot lieu","chua du 6","moi thu 1","ket luan som"],["6 lieu","du 6","sau lieu"]]],
  verdictKeys:[["dat"],["6/6","ca 6","sau lieu"],["5 phut"]],
- model:"<ul><li><b>Thao tác đúng — khung 4.4:</b> cho một liều vào 200 ml nước ở 22 °C và bấm đồng hồ theo dõi thời gian tan.</li><li><b>Thao tác sai 1 — khung 4.2:</b> thử trong nước 40 °C, ngoài khoảng 20–25 °C, làm bột tan nhanh hơn điều kiện quy định; sửa lại là dùng 200 ml nước ở 20–25 °C.</li><li><b>Thao tác sai 2 — khung 4.5:</b> mới thử 1 liều đã ghi kết luận đạt, trong khi phép thử yêu cầu đủ 6 liều; sửa lại là thử đủ 6 liều rồi mới kết luận.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> cả 6 liều tan trong 5 phút (2,5–3,2 phút) nên đạt.</li></ul>"},
-{id:5,title:"Chỉ tiêu 5 — Định tính",video:"clip-chi-tieu-5.mp4",
+ model:"<ul><li><b>Thao tác sai 1 — Bước 2:</b> chuẩn bị nước 40 °C, ngoài khoảng 20–25 °C, làm bột tan nhanh hơn điều kiện quy định; sửa lại là dùng 200 ml nước ở 20–25 °C.</li><li><b>Thao tác sai 2 — Bước 5:</b> mới thử liều 1 trong 2,5 phút đã ghi kết quả đạt, trong khi 5 gói còn lại chưa thử; sửa lại là thử đủ 6 liều rồi mới kết luận.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> cả 6 liều tan trong 5 phút (2,5–3,2 phút) nên đạt.</li></ul>"},
+{id:5,title:"Chỉ tiêu 5 — Định tính",video:"clip-chi-tieu-5.mp4",stepMode:true,
  req:"Yêu cầu: có phản ứng của paracetamol và clorpheniramin maleat. Paracetamol: lắc ½ gói với 10 ml aceton, lọc, bay hơi tới cắn, hòa cắn trong 2 ml HCl 10%, đun sôi 3 phút, thêm 10 ml nước, để nguội, thêm 1 giọt kali dicromat 5% cho màu tím không chuyển sang đỏ. Clorpheniramin: sắc ký lớp mỏng, vết thử cùng Rf, hình dạng và màu sắc với đối chiếu.",
- frames:[["5.1","Thẻ chỉ tiêu, định tính hai hoạt chất"],["5.2","½ gói + 10 ml aceton, lọc, bay hơi tới cắn"],["5.3","Thêm kali dicromat khi dung dịch còn nóng"],["5.4","Chiết ½ gói ethanol 96%, cô còn 1 ml"],["5.5","Để nguội rồi thêm dicromat: màu tím"],["5.6","Mức dung môi ngập vết chấm trên bản mỏng"],["5.7","Chuẩn bị đèn UV 254 nm"],["5.8","Khai triển đúng, soi UV 254 nm"],["5.9","Ghi kết luận định tính vào phiếu"]],
- correct:"5.5",wrong:["5.3","5.6"],
+ frames:[["1","Chuẩn bị bột thuốc, thuốc thử và bản mỏng"],["2","Chiết aceton, đun cắn với HCl, thêm nước và kali dicromat"],["3","Quan sát ống thử màu tím"],["4","Chấm dung dịch thử và đối chiếu, đặt bản mỏng vào bình"],["5","Quan sát bản mỏng dưới tử ngoại 254 nm"],["6","So vết thử với vết đối chiếu"],["7","Đối chiếu yêu cầu phản ứng hai hoạt chất"],["8","Kết luận và ghi kết quả vào phiếu"]],
+ correct:"5",wrong:["2","4"],
  missingOpts:["Chưa so vết thử với vết đối chiếu","Chưa để khô bản mỏng sau khai triển","Không thiếu bước nào"],missingOk:2,
- hint:"Chú ý hơi nóng bốc lên từ ống nghiệm lúc nhỏ kali dicromat, và mức dung môi trong bình khai triển so với vết chấm.",
- errKeys:[[["con nong","chua de nguoi","boc hoi","them khi nong"],["de nguoi","nguoi roi","de nguoi roi moi"]],
+ hint:"Chú ý số giọt kali dicromat được thêm vào ống thử, và mức dung môi trong bình khai triển so với vết chấm.",
+ errKeys:[[["nhieu giot","may giot","them nhieu","qua nhieu dicromat"],["1 giot","mot giot"]],
           [["ngap vet","cao hon vet","muc dung moi cao","ngap vet cham"],["duoi vet","thap hon vet","muc dung moi duoi"]]],
  verdictKeys:[["dat"],["tim"],["khong chuyen sang do","khong sang do"],["rf"]],
- model:"<ul><li><b>Thao tác đúng — khung 5.5:</b> để nguội dung dịch rồi mới thêm 1 giọt kali dicromat 5%, xuất hiện màu tím không chuyển sang đỏ; khung 5.8 khai triển với mức dung môi dưới vết chấm, soi UV 254 nm.</li><li><b>Thao tác sai 1 — khung 5.3:</b> thêm kali dicromat khi dung dịch còn bốc hơi nóng, chưa để nguội theo quy trình; sửa lại là thêm 10 ml nước, để nguội rồi mới thêm 1 giọt kali dicromat 5%.</li><li><b>Thao tác sai 2 — khung 5.6:</b> mức dung môi khai triển cao hơn, ngập vết chấm làm vết bị rửa trôi, sai Rf; sửa lại là để mức dung môi dưới vết chấm.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> đạt, vì paracetamol cho màu tím không chuyển sang đỏ và vết clorpheniramin cùng Rf, hình dạng, màu sắc với đối chiếu.</li></ul>"},
-{id:6,title:"Chỉ tiêu 6 — Định lượng clorpheniramin maleat",video:"clip-chi-tieu-6.mp4",
+ model:"<ul><li><b>Thao tác sai 1 — Bước 2:</b> thêm nhiều giọt kali dicromat 5% vào ống thử thay vì 1 giọt theo quy trình, làm hiện tượng màu khó đánh giá đúng; sửa lại là để nguội dung dịch rồi thêm đúng 1 giọt kali dicromat 5%.</li><li><b>Thao tác sai 2 — Bước 4:</b> mức dung môi khai triển cao hơn, ngập vết chấm làm vết bị rửa trôi, sai Rf; sửa lại là để mức dung môi dưới vết chấm.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> đạt, vì paracetamol cho màu tím không chuyển sang đỏ và vết clorpheniramin cùng Rf, hình dạng, màu sắc với đối chiếu.</li></ul>"},
+{id:6,title:"Chỉ tiêu 6 — Định lượng clorpheniramin maleat",video:"clip-chi-tieu-6.mp4",stepMode:true,
  req:"Yêu cầu: clorpheniramin maleat 1 mg ± 15% (0,85–1,15 mg/gói), tính theo khối lượng trung bình bột trong gói. Chiết đo quang acid màu: chuẩn và thử pha bình định mức 50 ml, siêu âm 15 phút; lọc bỏ 10 ml dịch lọc đầu; 3 bình lắng 60 ml gồm đệm acetat pH 4,6 5 ml, heliantin 0,1% 1 ml, dung dịch thử/chuẩn 5 ml (bình trắng 5 ml nước cất), cloroform 10 ml; lắc kỹ, để lắng 40–45 phút, đo lớp cloroform ở 420 nm.",
- frames:[["6.1","Thẻ chỉ tiêu, ba bình lắng"],["6.2","Pha chuẩn 10,2 mg, siêu âm 15 phút"],["6.3","Pha mẫu thử 1,4980 g, siêu âm 15 phút"],["6.4","Hứng ngay dịch lọc đầu vào bình lắng 1"],["6.5","Chuẩn bị 3 bình lắng, đệm, heliantin"],["6.6","Bỏ 10 ml dịch lọc đầu, cho dịch vào bình"],["6.7","Lắng 5 phút, đo lớp cloroform còn đục"],["6.8","Chuẩn bị máy UV-Vis 420 nm"],["6.9","Lắng 40–45 phút, đo 420 nm"],["6.10","Tính X = 0,995 mg/gói, kết luận"]],
- correct:"6.6",wrong:["6.4","6.7"],
+ frames:[["1","Chuẩn bị mẫu thử, mẫu chuẩn, đệm, heliantin và cloroform"],["2","Hòa tan, lọc mẫu, chuyển dịch lọc sang bình lắng"],["3","Thêm đệm acetat, heliantin, cloroform, lắc chiết cặp ion"],["4","Để bình lắng, lấy lớp cloroform đem đo"],["5","Đo ở 420 nm, ghi độ hấp thụ thử và chuẩn"],["6","Tính hàm lượng clorpheniramin và paracetamol"],["7","Đối chiếu giới hạn hàm lượng"],["8","Kết luận và ghi kết quả vào phiếu"]],
+ correct:"5",wrong:["2","4"],
  missingOpts:["Chưa pha bình trắng bằng nước cất","Chưa siêu âm hòa tan mẫu thử","Không thiếu bước nào"],missingOk:2,
  hint:"Chú ý phần dịch lọc nào được hứng vào bình lắng số 1, và thời gian lắng cùng độ trong của lớp cloroform khi đem đo.",
  errKeys:[[["dich loc dau","loc dau","khong bo","lay ngay phan dau"],["bo 10 ml","bo dich loc dau","dich loc sau"]],
           [["5 phut","lang ngan","con duc","chua lang hoan toan","do som"],["40","45","lang hoan toan","lop trong"]]],
  verdictKeys:[["dat"],["0,995","0.995"],["0,85","0.85"],["1,15","1.15"]],
- model:"<ul><li><b>Thao tác đúng — khung 6.6:</b> lọc bỏ 10 ml dịch lọc đầu, cho dịch lọc sau vào bình thử cùng đệm acetat, heliantin và cloroform; khung 6.9 để lắng hoàn toàn 40–45 phút rồi đo lớp cloroform trong ở 420 nm.</li><li><b>Thao tác sai 1 — khung 6.4:</b> lấy ngay dịch lọc đầu vào bình lắng, không bỏ 10 ml dịch lọc đầu theo quy trình; sửa lại là bỏ 10 ml dịch lọc đầu, dùng dịch lọc còn lại.</li><li><b>Thao tác sai 2 — khung 6.7:</b> chỉ để lắng 5 phút rồi đo lớp cloroform còn đục; sửa lại là lắc kỹ, để lắng hoàn toàn 40–45 phút ở nhiệt độ phòng máy quang phổ rồi mới rút dịch cloroform trong để đo.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> X = 0,995 mg/gói, trong giới hạn 0,85–1,15 mg/gói nên đạt.</li></ul>"},
-{id:7,title:"Chỉ tiêu 7 — Độ đồng đều hàm lượng clorpheniramin",video:"clip-chi-tieu-7.mp4",
+ model:"<ul><li><b>Thao tác sai 1 — Bước 2:</b> lấy ngay dịch lọc đầu vào bình lắng, không bỏ 10 ml dịch lọc đầu theo quy trình; sửa lại là bỏ 10 ml dịch lọc đầu, dùng dịch lọc còn lại.</li><li><b>Thao tác sai 2 — Bước 4:</b> chỉ để lắng 5 phút rồi đo lớp cloroform còn đục; sửa lại là lắc kỹ, để lắng hoàn toàn 40–45 phút rồi mới rút lớp cloroform trong để đo.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> clorpheniramin 0,995 mg/gói và paracetamol 152 mg/gói, trong giới hạn nên đạt.</li></ul>"},
+{id:7,title:"Chỉ tiêu 7 — Độ đồng đều hàm lượng clorpheniramin",video:"clip-chi-tieu-7.mp4",stepMode:true,
  req:"Yêu cầu: đạt theo Phụ lục 11.2 phương pháp 1. Thử 10 gói riêng lẻ: lấy hết bột một gói khuấy với 30 ml nước, dùng 5 ml nước rửa bột dính trong vỏ, gộp dung dịch, nước rửa và nước tráng cốc vào bình định mức 50 ml, siêu âm 15 phút, để nguội, lọc bỏ 10 ml dịch lọc đầu, chiết cặp ion đo quang như định lượng. Đạt khi không quá 1 đơn vị ngoài 85–115% hàm lượng trung bình và không đơn vị nào ngoài 75–125%.",
- frames:[["7.1","Thẻ chỉ tiêu, 10 gói riêng lẻ"],["7.2","Gộp bột 10 gói vào cốc lớn, trộn đều"],["7.3","Pha dung dịch đối chiếu"],["7.4","Vỏ gói còn bột bám bị bỏ sang một bên"],["7.5","10 bình định mức đánh số 1–10"],["7.6","Từng gói riêng, rửa vỏ 5 ml, bình 50 ml"],["7.7","Chiết cặp ion, lắng 40–45 phút, đo 420 nm"],["7.8","Hàm lượng 10 gói: 94–105% trung bình"],["7.9","Đối chiếu 85–115% và 75–125%, kết luận"],["K1","Bảng tổng hợp kết quả minh họa"]],
- correct:"7.6",wrong:["7.2","7.4"],
+ frames:[["1","Lấy 10 gói, chuẩn bị dụng cụ định lượng từng gói"],["2","Mở các gói, chuẩn bị phần mẫu định lượng"],["3","Chuyển bột trong vỏ gói sang dụng cụ chứa mẫu"],["4","Định lượng clorpheniramin bằng chiết đo quang acid màu"],["5","Tổng hợp hàm lượng 10 gói"],["6","Đối chiếu giới hạn 85–115% và 75–125%"],["7","Kết luận và ghi kết quả vào phiếu"]],
+ correct:"4",wrong:["2","3"],
  missingOpts:["Chưa lọc bỏ 10 ml dịch lọc đầu","Chưa tính hàm lượng trung bình của 10 gói","Không thiếu bước nào"],missingOk:2,
  hint:"Chú ý bột của 10 gói được xử lý chung hay riêng từng gói, và vỏ gói còn bột bám được xử lý thế nào.",
  errKeys:[[["gop","tron deu 10 goi","tron chung","mot coc lon","can mot phan"],["tung goi rieng","rieng le","tung goi mot","10 goi rieng"]],
           [["con bot bam","bo vo","khong rua vo","bot dinh vo"],["rua vo","5 ml nuoc rua","gop nuoc rua","rua sach vo"]]],
  verdictKeys:[["dat"],["85"],["115"],["75"],["125"]],
- model:"<ul><li><b>Thao tác đúng — khung 7.6:</b> làm từng gói riêng, rửa bột dính trong vỏ bằng 5 ml nước, gộp dung dịch, nước rửa và nước tráng cốc vào bình định mức 50 ml, siêu âm 15 phút, để nguội.</li><li><b>Thao tác sai 1 — khung 7.2:</b> gộp bột cả 10 gói trộn đều rồi cân một phần, làm mất thông tin hàm lượng từng đơn vị; sửa lại là thử riêng từng gói trong 10 gói.</li><li><b>Thao tác sai 2 — khung 7.4:</b> bỏ vỏ gói còn bột bám sang một bên, không rửa gộp làm hàm lượng gói thử thấp hơn thực tế; sửa lại là dùng 5 ml nước rửa sạch bột còn dính trong vỏ và gộp nước rửa vào bình định mức.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> 10/10 gói trong 85–115% hàm lượng trung bình, không gói nào ngoài 75–125% nên đạt.</li></ul>"}
+ model:"<ul><li><b>Thao tác sai 1 — Bước 2:</b> trộn bột cả 10 gói với nhau rồi lấy phần mẫu định lượng, làm mất thông tin hàm lượng từng đơn vị; sửa lại là thử riêng từng gói trong 10 gói.</li><li><b>Thao tác sai 2 — Bước 3:</b> chuyển bột nhưng vỏ gói còn bột bám mà không tráng rửa gộp, làm hàm lượng gói thử thấp hơn thực tế; sửa lại là dùng 5 ml nước rửa sạch bột còn dính trong vỏ và gộp nước rửa vào bình định mức.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> 10/10 gói trong 85–115% hàm lượng trung bình, không gói nào ngoài 75–125% nên đạt.</li></ul>"}
 ];
 const gv=new URLSearchParams(location.search).get("gv")==="1";
 if(gv)document.body.classList.add("gv");
@@ -172,16 +172,16 @@ DATA.forEach(d=>{
    <h2>${d.title}</h2><div class="req">${d.req}</div>
    <video controls preload="metadata" playsinline src="${d.video}"></video>
    <div class="quiz">
-    <p class="debai">Hãy xem clip ${d.title.toLowerCase()}, chọn các khung hình có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng khung đã chọn:</p>
-    <button class="reveal-frames" type="button" aria-expanded="false">Hãy chọn khung hình có lỗi sai</button>
+    <p class="debai">Hãy xem clip ${d.title.toLowerCase()}, chọn các bước hoặc khung hình có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng lựa chọn:</p>
+    <button class="reveal-frames" type="button" aria-expanded="false">${d.stepMode?"Hãy chọn bước có lỗi sai":"Hãy chọn khung hình có lỗi sai"}</button>
     <div class="frame-picker" hidden>
-      <p><b>1) Tích chọn nút của khung hình có lỗi sai.</b> Số khung tương ứng nhãn nhỏ trong clip.</p>
-      <div class="frame-buttons">${d.frames.map(f=>`<button class="frame-choice" type="button" data-code="${f[0]}" aria-pressed="false">Khung ${f[0]}</button>`).join("")}</div>
+      <p><b>1) Tích chọn nút của ${d.stepMode?"bước":"khung hình"} có lỗi sai.</b> ${d.stepMode?"Số bước tương ứng nhãn “Bước …” trong clip; ngay từ bước chuẩn bị của kiểm nghiệm viên nam đã là Bước 1.":"Số khung tương ứng nhãn nhỏ trong clip."}</p>
+      <div class="frame-buttons">${d.frames.map(f=>`<button class="frame-choice" type="button" data-code="${f[0]}" aria-pressed="false">${d.stepMode?"Bước":"Khung"} ${f[0]}</button>`).join("")}</div>
       <div class="error-details">${d.frames.map(f=>`
         <div class="error-detail" data-code="${f[0]}" hidden>
-          <h3>Khung ${f[0]}</h3>
+          <h3>${d.stepMode?"Bước":"Khung"} ${f[0]}${d.stepMode?" — "+f[1]:""}</h3>
           <label for="err${d.id}-${f[0]}">Lỗi sai phát hiện là gì:</label>
-          <textarea class="error-text" id="err${d.id}-${f[0]}" data-code="${f[0]}" placeholder="Lỗi sai trong khung này là …"></textarea>
+          <textarea class="error-text" id="err${d.id}-${f[0]}" data-code="${f[0]}" placeholder="Lỗi sai trong ${d.stepMode?"bước":"khung"} này là …"></textarea>
           <label for="fix${d.id}-${f[0]}">Cách chỉnh sửa:</label>
           <textarea class="fix-text" id="fix${d.id}-${f[0]}" data-code="${f[0]}" placeholder="Cách thực hiện đúng là …"></textarea>
         </div>`).join("")}
@@ -205,7 +205,7 @@ DATA.forEach(d=>{
   reveal.onclick=()=>{
     picker.hidden=!picker.hidden;
     reveal.setAttribute("aria-expanded",String(!picker.hidden));
-    reveal.textContent=picker.hidden?"Hãy chọn khung hình có lỗi sai":"Ẩn các nút khung hình";
+    reveal.textContent=picker.hidden?(d.stepMode?"Hãy chọn bước có lỗi sai":"Hãy chọn khung hình có lỗi sai"):(d.stepMode?"Ẩn các nút bước":"Ẩn các nút khung hình");
   };
   sec.querySelectorAll(".frame-choice").forEach(btn=>{
     btn.onclick=()=>{
@@ -606,7 +606,7 @@ function checkCompletion(){
   if(allCriteria&&finDone&&allPost){
     const done=document.getElementById("completion");done.hidden=false;
     const ps=postScore(),cs=criteriaScore();
-    document.getElementById("completionScore").innerHTML=`<b>Tổng kết:</b> bạn đã đúng ${ps.c}/7 hoạt động Post-test (${ps.p}%) và đúng ${cs.c}/7 chỉ tiêu trong phần chọn khung hình (${cs.p}%).`;
+    document.getElementById("completionScore").innerHTML=`<b>Tổng kết:</b> bạn đã đúng ${ps.c}/7 hoạt động Post-test (${ps.p}%) và đúng ${cs.c}/7 chỉ tiêu trong phần chọn bước/khung hình (${cs.p}%).`;
     done.scrollIntoView({behavior:"smooth",block:"nearest"});
   }
 }
@@ -618,13 +618,13 @@ function grade(d,sec){
   const verTxt=document.getElementById("verTxt"+d.id).value.trim();
   const box=sec.querySelector(".feedback");
   const missing=[];
-  if(st.selected.size===0)missing.push("chọn ít nhất một khung hình có lỗi sai");
+  if(st.selected.size===0)missing.push(d.stepMode?"chọn ít nhất một bước có lỗi sai":"chọn ít nhất một khung hình có lỗi sai");
   const errTxt={},fixTxt={};
   sec.querySelectorAll(".error-text").forEach(t=>{errTxt[t.dataset.code]=t.value.trim();});
   sec.querySelectorAll(".fix-text").forEach(t=>{fixTxt[t.dataset.code]=t.value.trim();});
   st.selected.forEach(code=>{
-    if((errTxt[code]||"").length<8)missing.push("điền lỗi sai phát hiện ở Khung "+code);
-    if((fixTxt[code]||"").length<8)missing.push("điền cách chỉnh sửa ở Khung "+code);
+    if((errTxt[code]||"").length<8)missing.push("điền lỗi sai phát hiện ở "+(d.stepMode?"Bước ":"Khung ")+code);
+    if((fixTxt[code]||"").length<8)missing.push("điền cách chỉnh sửa ở "+(d.stepMode?"Bước ":"Khung ")+code);
   });
   if(miss===undefined)missing.push("chọn bước còn thiếu");
   if(!ver)missing.push("chọn đánh giá đạt/không đạt/thử lại");
@@ -638,9 +638,9 @@ function grade(d,sec){
   st.attempts++;
   const selected=[...st.selected].sort();
   const parts={
-    "chọn đúng các khung hình có lỗi sai":selected.length===d.wrong.length&&d.wrong.every(w=>st.selected.has(w)),
-    "lỗi sai phát hiện ở từng khung đã chọn":d.wrong.every((w,i)=>st.selected.has(w)&&hit(errTxt[w]||"",[d.errKeys[i][0]])),
-    "cách chỉnh sửa ở từng khung đã chọn":d.wrong.every((w,i)=>st.selected.has(w)&&hit(fixTxt[w]||"",[d.errKeys[i][1]])),
+    [d.stepMode?"chọn đúng các bước có lỗi sai":"chọn đúng các khung hình có lỗi sai"]:selected.length===d.wrong.length&&d.wrong.every(w=>st.selected.has(w)),
+    [d.stepMode?"lỗi sai phát hiện ở từng bước đã chọn":"lỗi sai phát hiện ở từng khung đã chọn"]:d.wrong.every((w,i)=>st.selected.has(w)&&hit(errTxt[w]||"",[d.errKeys[i][0]])),
+    [d.stepMode?"cách chỉnh sửa ở từng bước đã chọn":"cách chỉnh sửa ở từng khung đã chọn"]:d.wrong.every((w,i)=>st.selected.has(w)&&hit(fixTxt[w]||"",[d.errKeys[i][1]])),
     "nhận xét bước còn thiếu":Number(miss)===d.missingOk,
     "đánh giá đạt/không đạt kèm căn cứ":ver==="dat"&&hit(verTxt,d.verdictKeys)};
   const allOk=Object.values(parts).every(Boolean);
